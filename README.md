@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225230159
+# Name:Madhumithra P
+# Date:01-12-2026
 
 
 # AIM:
@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="1216" height="890" alt="usecase diagram" src="https://github.com/user-attachments/assets/bcc47b18-4d9d-4ced-9d8c-57912b5d9c43" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="740" height="620" alt="class diagram" src="https://github.com/user-attachments/assets/9cd8558c-53ad-4846-ad24-bc1b4ff124bc" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -66,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="877" height="486" alt="communication diagram" src="https://github.com/user-attachments/assets/659fd505-f4e7-48c0-965c-70d1b22fbfd3" />
 
 
 # PACKAGE DIAGRAM:
@@ -77,6 +80,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="703" height="547" alt="package diagram" src="https://github.com/user-attachments/assets/0054da49-6d5e-47cb-a541-7ef5cf0dcc47" />
 
 
 
@@ -96,6 +100,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="601" height="831" alt="activity diagram" src="https://github.com/user-attachments/assets/d03bc649-0605-4aee-81ac-7d95b2e20cb1" />
 
 
 
@@ -116,6 +121,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1052" height="828" alt="Screenshot 2026-12-01 111123" src="https://github.com/user-attachments/assets/c41148a0-ae3c-4626-89f4-3bd8c8524050" />
 
 
 
